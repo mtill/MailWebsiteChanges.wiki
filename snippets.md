@@ -1,7 +1,8 @@
 # Welcome to the MailWebsiteChanges wiki!
 
 This site collects xpath/regex snippets for some websites. You might add them to your config.py file.
-Please feel free to contribute and to add your own snippet...!
+
+**Please feel free to contribute and to add your own snippet...!**
 
 <pre><code>
 * www.solar-log.com (SolarLog 1000)
