@@ -9,7 +9,7 @@ This site collects xpath/regex snippets for some websites. You might add them to
   'shortname': 'SVN_example',
   'uri': 'cmd://svn log https://svn.my-example-repositry-server.de/svn/Repo -v',
   'type': 'text',
-  'contentregex': '-{72,72}\n(.*?)-{72,72}\n'
+  'contentregex': '-{72,72}\n(.*?)(?=-{72,72})'
 
 * www.solar-log.com (SolarLog 1000)
   'shortname': 'SolarLog',
