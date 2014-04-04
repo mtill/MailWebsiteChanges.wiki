@@ -11,6 +11,9 @@ This site collects xpath/regex snippets for some websites. You might add them to
   'type': 'text',
   'contentregex': '-{72,72}\n(.*?)(?=-{72,72})'
 
+  To get changes side-by-side, use
+    'uri': 'cmd://svn log --diff --diff-cmd "diff" -x "-y --suppress-common-lines" https://svn.my-example-repositry-server.de/svn/Repo -v'
+
 * www.solar-log.com (SolarLog 1000)
   'shortname': 'SolarLog',
   'uri': 'http://www.solar-log.com/typo3conf/ext/getfirmware/getfirmware.php?s=3&logid=7&wrid=999&lng=DE',
