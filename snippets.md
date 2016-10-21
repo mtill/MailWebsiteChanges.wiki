@@ -74,3 +74,43 @@ This site collects xpath/regex snippets for some websites. You might add them to
   'contentxpath': "//*[@id='content-noright']/p[position()>1]"
 
 </code></pre>
+#### Software updates snippets examples
+
+```python
+# GitHub, new software release
+{'shortname': 'GitHub, new release - projectname',
+           'uri': 'https://github.com/username/project/tags.atom',
+           'contentxpath': '//entry/title',
+           'encoding': 'utf-8'},
+           
+# GitHub, new commits
+{'shortname': 'GitHub, new commits - projectname',
+           'uri': 'https://github.com/username/project/commits/master.atom',
+           'contentxpath': '//entry/id',
+           'encoding': 'utf-8'},
+           
+# SourceForge, new software release
+{'shortname': 'SourceForge, new release - projectname',
+           'uri': 'https://sourceforge.net/projects/projectname/',
+           'contentxpath': '//section[@id=\'download_button\']//small',
+           'encoding': 'utf-8'},  
+
+# Mercurial, new software release
+{'shortname': 'Mercurial, new release - projectname',
+           'uri': 'http://url/projectname/tags',
+           'contentxpath': '//tr[@class=\'tagEntry\']',
+           'contentregex': '/projectname/rev/release-*.*.*',
+           'encoding': 'utf-8'},  
+
+# Mercurial, new commits
+{'shortname': 'Mercurial, new commits - projectname',
+           'uri': 'http://url/repos/projectname/rev/tip',
+           'contentxpath': '//h3',
+           'encoding': 'utf-8'},           
+
+# Bazaar - Launchpad, new revision
+{'shortname': 'Bazaar Launchpad, new revision - projectname',
+           'uri': 'https://bazaar.launchpad.net/~projectname/projectname/trunk/files',
+           'contentxpath': '//span[@class=\'breadcrumb\']',
+           'encoding': 'utf-8'},
+```
